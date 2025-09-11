@@ -22,7 +22,7 @@ Amaç; kullanıcı yönetimi, öğrenci/ders işlemleri, kayıt yönetimi ve rol
 ### Backend
 1. Repoyu klonla:
    ```bash
-   git clone https://github.com/erenayyalcin1/ogrenci-otomasyon.git
+   git clone https://github.com/erenayyalcin1/ogrenci-Otomasyonu.git
 
    cd ogrenci-otomasyon/backend
 
